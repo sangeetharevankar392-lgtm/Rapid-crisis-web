@@ -1,0 +1,1 @@
+Hospitality venues face unpredictable, high-stakes emergencies that demand instantaneous, coordinated reactions to protect lives and property. During a crisis, critical information is often siloed, fracturing communication between distressed guests, on-site staff, and first responders.
